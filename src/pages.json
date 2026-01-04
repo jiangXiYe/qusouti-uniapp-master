@@ -1,0 +1,15 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"type": "home",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"navigationBarTextStyle": "black",
+				"navigationBarBackgroundColor": "#ffffff",
+				"backgroundColor": "#ffffff"
+			}
+		}
+	],
+	"subPackages": []
+}

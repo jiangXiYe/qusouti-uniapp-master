@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        // 推荐安装的插件
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "stylelint.vscode-stylelint",
+    ]
+}

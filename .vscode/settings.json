@@ -1,0 +1,40 @@
+{
+    "editor.formatOnPaste": false,
+    // 保存时执行格式化
+    "editor.formatOnSave": false,
+    // 保存时指定插件操作
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "never",
+        "source.fixAll.eslint": "explicit",
+        "source.fixAll.stylelint": "explicit"
+    },
+    // 设置默认用prettier插件进行代码格式化
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    // stylelint 校验的文件格式
+    "stylelint.validate": [
+        "css",
+        "postcss",
+        "less",
+        "scss",
+        "sass",
+        "vue",
+        "html"
+    ],
+    // 配置语言的文件关联
+    "files.associations": {
+        "pages.json": "jsonc", // pages.json 可以写注释
+        "manifest.json": "jsonc" // manifest.json 可以写注释
+    },
+    "explorer.fileNesting.enabled": true, // 开启文件嵌套
+    "explorer.fileNesting.expand": false, // 默认折叠
+    "explorer.fileNesting.patterns": {
+        "package.json": "pnpm-lock.yaml,.gitignore,,.npmrc",
+        "eslint.config.mjs": ".eslintrc-auto-import.*,.eslintignore,.prettierignore,.stylelintignore,.commitlintrc.*,prettier.*,stylelint.*",
+        "postcss.config.js": "tailwind.config.js",
+        ".env": ".env.development,.env.production"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    // "scss.lint.unknownAtRules": "ignore"
+}
